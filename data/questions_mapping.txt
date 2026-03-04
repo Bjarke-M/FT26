@@ -1,0 +1,203 @@
+FT26 FOLKETINGSVALG 2026 - QUESTION MAPPING
+================================================================================
+
+Column: q1270
+Question 1 of 25
+Topic: BOLIG
+Question: De boligejere, der tjener mest på prisstigninger, skal betale mere i skat
+Argument for: Boligpriserne er steget markant mange steder, og nogle boligejere har fået store gevinster. Hvis de, der tjener mest på bolig, betaler mere i skat, kan det bidrage til mere økonomisk lighed og give flere penge til velfærd.
+Argument against: Boligejere betaler allerede høje skatter og afgifter og har allerede betalt skat af de penge, de har købt boligen for. At købe en bolig er en stor beslutning, som folk planlægger deres økonomi efter langt frem i tiden, så det skaber stor usikkerhed at lave om på skatten.
+================================================================================
+
+Column: q1275
+Question 2 of 25
+Topic: FORSVAR OG SIKKERHED
+Question: Danmark bruger for mange penge på at støtte Ukraine i krigen mod Rusland
+Argument for: Det er vigtigere at bruge ressourcerne på udfordringer i Danmark end en krig langt væk.
+Argument against: Støtten til Ukraine bidrager til europæisk sikkerhed og til at modstå russisk aggression. Det kommer også Danmark til gode.
+================================================================================
+
+Column: q1304
+Question 3 of 25
+Topic: ØKONOMI OG ARBEJDSMARKED
+Question: Store Bededag skal genindføres som helligdag, selv om det koster staten penge
+Argument for: Det var forkert at afskaffe Store Bededag, fordi det øgede folks samlede arbejdstid. Familier og lønmodtagere er pressede og har derfor behov for den fridag.
+Argument against: Det mindsker arbejdsudbuddet og kan koste staten flere milliarder kroner om året at genindføre helligdagen. Der er brug for pengene til andre prioriteter. Samtidig er det usikkert, hvordan man skal rulle bededagstillægget tilbage.
+================================================================================
+
+Column: q1300
+Question 4 of 25
+Topic: RETSPOLITIK
+Question: Det er vigtigere at kunne udvise flere kriminelle udlændinge end at overholde internationale konventioner
+Argument for: Det virker urimeligt, hvis en udlænding får lov at blive i landet trods alvorlig kriminalitet. Det kan krænke retsfølelsen og svække tilliden til systemet.
+Argument against: Konventioner beskytter grundlæggende rettigheder, og det er afgørende for et lille land som Danmark, at der er en international retsorden, som verdens lande følger. Hvis vi ikke selv overholder konventionerne, er vi med til at underminere dem.
+================================================================================
+
+Column: q1289
+Question 5 of 25
+Topic: SOCIAL OG ULIGHED
+Question: Der skal være større udligning mellem rige og fattige kommuner
+Argument for: Der er stor forskel på, hvor velstillede kommunernes borgere er, og hvor meget hjælp de behøver fra det offentlige. Hvis pengene omfordeles endnu mere end i dag, kan det sikre mere ensartet velfærd på tværs af landet og skabe mere lighed.
+Argument against: De rigeste kommuner betaler allerede meget til de fattigste, og mere udligning kan mindske kommunernes incitament til selv at blive mere effektive, styrke erhvervsliv og skabe job. Mere omfordeling kan svække det kommunale selvstyre og mindske borgeres støtte til systemet i de kommuner, der skal betale mere.
+================================================================================
+
+Column: q1301
+Question 6 of 25
+Topic: ØKONOMI OG ARBEJDSMARKED
+Question: Folkepensionsalderen skal fortsat stige med et år, når den gennemsnitlige levealder stiger med et år
+Argument for: Den stigende pensionsalder er en hovedårsag til Danmarks stærke økonomi. Det er naturligt, at vi arbejder længere i takt med, at vi lever længere.
+Argument against: Pensionsalderen kan ikke blive ved med at stige. Der må være grænser for, hvor længe man skal arbejde, og den stigende pensionsalder er hårdere for nogle grupper end for andre.
+================================================================================
+
+Column: q1285
+Question 7 of 25
+Topic: SKAT
+Question: Skatten for de højeste indkomster skal sættes op
+Argument for: Hvis de rigeste betaler mere i skat, giver det mere lighed i samfundet, og det kan give flere penge, staten kan bruge.
+Argument against: Dem med de højeste indkomster i forvejen er dem, som betaler og bidrager mest i skat. Skattestigninger kan mindske incitamentet til at arbejde og investere, og det kan gå ud over den samlede velstand.
+================================================================================
+
+Column: q1298
+Question 8 of 25
+Topic: UDVIKLINGSBISTAND
+Question: Danmark skal bruge færre penge på udviklingsbistand
+Argument for: Pengene kan bruges bedre på nationale udfordringer. Danmark kan godt sænke bistanden og stadig betale mere end mange andre lande i forhold til vores størrelse.
+Argument against: Udviklingsbistand er vigtigt for stabilitet og for at bekæmpe fattigdom, der kan føre til flygtningestrømme. Danmark lever i dag akkurat op til FN's anbefaling om, hvor meget de rige lande bør betale i bistand, og det er vigtigt for Danmarks omdømme, at vi bliver ved med det.
+================================================================================
+
+Column: q1278
+Question 9 of 25
+Topic: KLIMA, MILJØ OG LANDBRUG
+Question: Atomkraft på dansk jord skal være en del af energiforsyningen på længere sigt
+Argument for: Atomkraft udleder næsten ingen CO2 og er derfor et klimavenligt alternativ til olie og kul. Samtidig kræver det meget mindre plads end vind- og solenergi, og det er stabilt døgnet rundt.
+Argument against: Atomkraft vil være dyrt og tage lang tid at anlægge. Samtidig rejser det spørgsmål om sikkerhed og opbevaring af atomaffald, som er radioaktivt i tusinder af år.
+================================================================================
+
+Column: q1305
+Question 10 of 25
+Topic: ØKONOMI OG ARBEJDSMARKED
+Question: Overførselsindkomsten til de fattigste kontanthjælpsmodtagere skal sættes op
+Argument for: Uligheden i Danmark er blevet for stor. Vi er for rigt et samfund til at lade de fattigste være så økonomisk pressede, som det er tilfældet for nogle, og det er ikke alle, der er i stand til at arbejde.
+Argument against: Det skal kunne betale sig at arbejde. Hvis overførselsindkomsterne er for høje, mindsker det incitamentet til at komme i job.
+================================================================================
+
+Column: q1294
+Question 11 of 25
+Topic: SKOLE OG UDDANNELSE
+Question: Flere børn med særlige udfordringer bør gå i specialklasse frem for i almindelige skoleklasser
+Argument for: Specialklasser kan give bedre støtte til barnet med udfordringer. Hvis børn med særlige udfordringer kommer ud af de almindelige klasser, kan der blive mere ro og lærerfokus til de øvrige børn.
+Argument against: Det kan stigmatisere børn med særlige behov og skabe en mindre rummelig folkeskole. Det er uholdbart, at flere og flere børn ikke kan være i den almindelige folkeskole, da børn i specialtilbud ofte klarer sig dårligt i forhold til uddannelse og arbejde.
+================================================================================
+
+Column: q1277
+Question 12 of 25
+Topic: KLIMA, MILJØ OG LANDBRUG
+Question: Det skal være forbudt for landbruget at sprøjte på sårbare drikkevandsområder, selv om det kan gøre produktionen af fødevarer dyrere
+Argument for: Et sprøjteforbud kan beskytte drikkevandet og mindske risikoen for forurening. Det vurderes at være billigere at beskytte de såkaldte sårbare grundvandsdannende områder omkring vandforsyningerne mod pesticider end at skulle rense drikkevandet.
+Argument against: Der findes andre metoder til beskyttelse af områderne. Man kan for eksempel give tilskud til pesticidfri dyrkning, lægge skat på pesticider og indgå frivillige aftaler. Et forbud kan presse landbruget, svække danske fødevarers konkurrenceevne og koste arbejdspladser.
+================================================================================
+
+Column: q1292
+Question 13 of 25
+Topic: TRANSPORT
+Question: Det er vigtigere at investere i tog og busser end i motorveje
+Argument for: Kollektiv transport er klimavenligt og vigtigt for, at folk uden bil kan komme rundt, mens motorveje fremmer biltrafik og støj og skæmmer landskabet. Der er brug for bedre kollektiv trafik uden for de store byer.
+Argument against: Mange er afhængige af bil, især uden for byerne. Det skal være let at pendle til job. Et udbygget motorvejsnet er godt for samfundet, fordi varer og arbejdskraft let kan transporteres rundt i landet.
+================================================================================
+
+Column: q1288
+Question 14 of 25
+Topic: SOCIAL OG ULIGHED
+Question: Det er okay, at den økonomiske ulighed stiger, så længe alle bliver rigere
+Argument for: Ulighed er ikke et problem i sig selv. Det afgørende er, om alle har en rimelig levestandard, og alle mærker fremgang.
+Argument against: Ulighed er et problem i sig selv, fordi det skaber kløfter mellem de rigeste og de fattigste og mistillid til samfundets institutioner.
+================================================================================
+
+Column: q1290
+Question 15 of 25
+Topic: SUNDHED
+Question: Prisen på cigaretter bør sættes markant op
+Argument for: Højere priser kan få flere til at skrue ned eller helt stoppe med at ryge, især unge. Det vil gavne folkesundheden, mindske udgifterne til sundhed og betyde, at folk lever længere.
+Argument against: Højere cigaretpriser rammer især dem med de laveste indkomster. Det kan få flere til at købe cigaretter i udlandet frem for i danske butikker, og det kan øge illegalt salg. Staten skal ikke være formynderisk.
+================================================================================
+
+Column: q1293
+Question 16 of 25
+Topic: TRANSPORT
+Question: Afgifter på benzin og diesel skal sænkes
+Argument for: Det er urimeligt, at det er dyrere at køre i benzin- eller dieselbil end elbil. Det er ikke alle, der vil eller har råd til at skifte til elbil. Inden for varevogne og specialkøretøjer findes der sjældent gode, elektriske alternativer, så afgifterne rammer erhvervslivet.
+Argument against: Lavere afgifter kan øge forbruget af benzin og diesel og mindske incitamentet til at skifte til elkøretøjer. Det kan skade den grønne omstilling.
+================================================================================
+
+Column: q1306
+Question 17 of 25
+Topic: ØKONOMI OG ARBEJDSMARKED
+Question: Politikerne skal arbejde for en aftale om at sætte arbejdstiden ned, selv om det vil koste samfundet og den enkelte noget økonomisk
+Argument for: Kortere arbejdstid kan forbedre folks trivsel, give mere tid til familien, mindske stress og øge arbejdsglæden. Man kan også blive mere effektiv i de timer, man arbejder.
+Argument against: Det kan give lavere løn og vil koste skatteindtægter, vækst og velstand i samfundet.
+================================================================================
+
+Column: q1308
+Question 18 of 25
+Topic: UDLÆNDINGE
+Question: Ansøgere om dansk statsborgerskab skal screenes for antidemokratiske holdninger
+Argument for: Det skal sikre, at personer, der får statsborgerskab, respekterer demokratiske værdier, ytringsfrihed og ligestilling. Hvis man skal være dansk statsborger, skal man bakke op om grundlæggende, danske værdier.
+Argument against: Det kan være svært at vurdere holdninger objektivt. Staten skal ikke bestemme, hvad man må mene, så længe man overholder samfundets love og regler.
+================================================================================
+
+Column: q1279
+Question 19 of 25
+Topic: KLIMA, MILJØ OG LANDBRUG
+Question: Når der skal sættes solceller op, bør hensyn til lokalbefolkningen veje tungere end grøn omstilling
+Argument for: Store solcelleanlæg kan ødelægge landskaber, genere folks udsigt og svække værdien af ejendommene i nærheden. Det går særligt ud over folk i landdistrikterne.
+Argument against: Hensynet til klimaet kræver hurtig udbygning af vedvarende energi, og så må man acceptere, at det går ud over nogen.
+================================================================================
+
+Column: q1307
+Question 20 of 25
+Topic: ØKONOMI OG ARBEJDSMARKED
+Question: Der skal åbnes for mere udenlandsk arbejdskraft fra lande uden for Europa og Nordamerika
+Argument for: Der mangler hænder i mange sektorer i Danmark, for eksempel inden for sundhed, pleje, byggeri og tech, og der er ikke nok at hente i Europa og Nordamerika.
+Argument against: Det kan skabe problemer med dårlig integration, hvis der kommer for mange hertil fra ikke-vestlige lande.
+================================================================================
+
+Column: q1295
+Question 21 of 25
+Topic: SKOLE OG UDDANNELSE
+Question: Det skal være lettere at smide elever ud af deres folkeskole, hvis deres adfærd skaber problemer
+Argument for: Det kan skabe mere ro for resten af klassen, og lærerne får frigjort opmærksomhed til at tage sig af de øvrige elever. Kommunen må give et andet skoletilbud til eleven, der er smidt ud.
+Argument against: I dag kan en skoleleder anmode kommunen om at flytte en elev til en anden skole, hvis der er særlige problemer. Det skal ikke være lettere at smide elever ud. Skolen og kommunen må tilbyde eleven den rette hjælp frem for at ekskludere eleven yderligere.
+================================================================================
+
+Column: q1287
+Question 22 of 25
+Topic: SKAT
+Question: Momsen på fødevarer skal sænkes
+Argument for: Fødevarer er blevet så dyre, at det rammer mange husholdninger hårdt, især dem med de laveste indkomster. En sænkning af momsen kan dæmpe udviklingen.
+Argument against: Det er dyrt for staten at sænke fødevaremomsen, og hjælpen kommer også de rigeste til gavn. Det skaber mere bureaukrati, at der bliver forskel på momsen på fødevarer og andre varer og tjenester.
+================================================================================
+
+Column: q1280
+Question 23 of 25
+Topic: KULTUR
+Question: Staten skal skære i støtten til Danmarks Radio
+Argument for: Der er ikke behov for at bruge skattekroner på et så stort statsligt medie. Forbrugerne ved bedst selv, hvad de vil have, og der er et godt og bredt medieudbud. DR skal ikke blive så stort, at det gør det svært for private medier at konkurrere.
+Argument against: DR spiller en vigtig rolle for oplysning, kultur og demokrati i hele landet. I en tid, hvor udenlandske techfirmaer og sociale medier vokser, er der brug for et troværdigt medie, der ikke skal tjene penge på brugerne.
+================================================================================
+
+Column: q1281
+Question 24 of 25
+Topic: REGERINGSDANNELSE
+Question: Det vil være bedst, hvis der dannes en regering hen over midten
+Argument for: En midterregering kan skabe mere stabile og langtidsholdbare politiske løsninger, og den kan være uafhængig af partier med yderligtgående holdninger.
+Argument against: Det vil være bedre med en regering, der fører en tydeligt rød eller blå politik. Det gør det også mere klart, hvem der har ansvaret.
+================================================================================
+
+Column: q1299
+Question 25 of 25
+Topic: ÆLDRE
+Question: Det er vigtigere, at der kan skaffes nok ansatte til ældreplejen, end om de kan tale dansk
+Argument for: Danmark mangler sosu'er og andet personale i ældreplejen, og der er behov for også at ansætte folk med udenlandsk baggrund for at skaffe nok hænder. Det går ud over de ældre, hvis krav om danskkundskaber betyder, at der er for få ansatte.
+Argument against: Det kan være utrygt for nogle ældre at få besøg eller personlig pleje af nogen, de har svært ved at tale med og forstå. Hvis de ansatte ikke kan tale dansk, kan det give ringere pleje for den enkelte.
+================================================================================
+
